@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "328160241081",
+    "project_id": "vidyarthibus-cc31e",
+    "storage_bucket": "vidyarthibus-cc31e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:328160241081:android:956b22e415f42500184268",
+        "android_client_info": {
+          "package_name": "com.mindmatrix.vidyarthibus"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAP2gdFFYhcBSPaBg4ZZHiDI8rzcIKRmxA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

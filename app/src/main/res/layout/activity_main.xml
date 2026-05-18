@@ -1,0 +1,610 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+    PALETTE
+    Header      : #FFB6C1  baby pink
+    Background  : #FAFAFA  soft white
+    Yellow card : #FEFAC4  pastel lemon yellow
+    Green card  : #D8F5E3  pastel mint green
+    Pink card   : #FFE4EE  light pink
+    All text    : #1A1A1A  black bold
+    Muted       : #777777
+-->
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:scrollbars="none"
+    android:overScrollMode="always"
+    android:background="#FAFAFA"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- ══════════════════════════════════ -->
+        <!--     BABY PINK HERO HEADER         -->
+        <!-- ══════════════════════════════════ -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFB6C1"
+            android:paddingLeft="22dp"
+            android:paddingRight="22dp"
+            android:paddingTop="50dp"
+            android:paddingBottom="26dp">
+
+            <!-- App name row -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="2dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="&#128652;"
+                    android:textSize="30sp"
+                    android:layout_marginRight="10dp" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Vidyarthi Bus"
+                        android:textSize="26sp"
+                        android:textStyle="bold"
+                        android:textColor="#1A1A1A" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Real-time crowd tracker"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        android:textColor="#555555"
+                        android:layout_marginTop="1dp" />
+
+                </LinearLayout>
+
+                <!-- LIVE badge -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="&#9679; LIVE"
+                    android:textSize="11sp"
+                    android:textStyle="bold"
+                    android:textColor="#FFFFFF"
+                    android:background="#E8341C"
+                    android:paddingLeft="10dp"
+                    android:paddingRight="10dp"
+                    android:paddingTop="5dp"
+                    android:paddingBottom="5dp" />
+
+            </LinearLayout>
+
+            <!-- Big clock -->
+            <TextClock
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:format12Hour="hh:mm a"
+                android:textSize="54sp"
+                android:textStyle="bold"
+                android:textColor="#1A1A1A"
+                android:letterSpacing="-0.02"
+                android:layout_marginTop="14dp"
+                android:layout_marginBottom="4dp" />
+
+            <!-- Info row -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/timeText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="&#128336; Next 8:45 AM"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:textColor="#444444"
+                    android:layout_marginRight="14dp" />
+
+                <TextView
+                    android:id="@+id/etaText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="&#9201; ETA 10 min"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:textColor="#444444"
+                    android:layout_marginRight="14dp" />
+
+                <TextView
+                    android:id="@+id/weatherText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="&#9728; Clear"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:textColor="#444444" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- ══════════════════════════════════ -->
+        <!--          BODY CARDS               -->
+        <!-- ══════════════════════════════════ -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingLeft="18dp"
+            android:paddingRight="18dp"
+            android:paddingTop="18dp"
+            android:paddingBottom="40dp">
+
+            <!-- ── ROUTE CARD pastel yellow ── -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="#FEFAC4"
+                android:padding="18dp"
+                android:layout_marginBottom="14dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginBottom="12dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="&#128652;"
+                        android:textSize="20sp"
+                        android:layout_marginRight="10dp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="SELECT ROUTE"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:textColor="#1A1A1A"
+                        android:letterSpacing="0.1" />
+
+                </LinearLayout>
+
+                <Spinner
+                    android:id="@+id/busSpinner"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:background="#FFFFFF"
+                    android:padding="10dp"
+                    android:popupBackground="#FFFFFF" />
+
+            </LinearLayout>
+
+            <!-- ── CROWD METER CARD pastel pink ── -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="#FFE4EE"
+                android:padding="18dp"
+                android:layout_marginBottom="14dp">
+
+                <!-- Header -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginBottom="12dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="&#128202;"
+                        android:textSize="20sp"
+                        android:layout_marginRight="10dp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="CROWD METER"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:textColor="#1A1A1A"
+                        android:letterSpacing="0.1" />
+
+                </LinearLayout>
+
+                <!-- Crowd level -->
+                <TextView
+                    android:id="@+id/crowdText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Moderately Crowded"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    android:textColor="#1A1A1A"
+                    android:layout_marginBottom="14dp" />
+
+                <!-- Progress bar -->
+                <ProgressBar
+                    android:id="@+id/crowdProgress"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="10dp"
+                    android:max="100"
+                    android:progress="60"
+                    android:progressTint="#FFB6C1"
+                    android:progressBackgroundTint="#F5D0DA"
+                    android:layout_marginBottom="18dp" />
+
+                <!-- 3 STAT TILES — horizontal, autoSize, no clipping -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:baselineAligned="false"
+                    android:layout_marginBottom="16dp">
+
+                    <!-- ── CAPACITY (baby pink) ── -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:minHeight="100dp"
+                        android:orientation="vertical"
+                        android:background="#FFB6C1"
+                        android:paddingTop="12dp"
+                        android:paddingBottom="12dp"
+                        android:paddingLeft="4dp"
+                        android:paddingRight="4dp"
+                        android:gravity="center"
+                        android:layout_marginRight="5dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="&#127919;"
+                            android:textSize="22sp"
+                            android:gravity="center" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="CAPACITY"
+                            android:textSize="9sp"
+                            android:textStyle="bold"
+                            android:textColor="#1A1A1A"
+                            android:letterSpacing="0.06"
+                            android:gravity="center"
+                            android:singleLine="true"
+                            android:layout_marginTop="5dp" />
+
+                        <TextView
+                            android:id="@+id/percentText"
+                            android:layout_width="match_parent"
+                            android:layout_height="38dp"
+                            android:text="60%"
+                            android:textStyle="bold"
+                            android:textColor="#1A1A1A"
+                            android:gravity="center"
+                            android:lines="1"
+                            android:maxLines="1"
+                            android:autoSizeTextType="uniform"
+                            android:autoSizeMinTextSize="10sp"
+                            android:autoSizeMaxTextSize="26sp"
+                            android:autoSizeStepGranularity="1sp"
+                            android:layout_marginTop="3dp" />
+
+                    </LinearLayout>
+
+                    <!-- ── SEATS LEFT (mint green) ── -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:minHeight="100dp"
+                        android:orientation="vertical"
+                        android:background="#D8F5E3"
+                        android:paddingTop="12dp"
+                        android:paddingBottom="12dp"
+                        android:paddingLeft="4dp"
+                        android:paddingRight="4dp"
+                        android:gravity="center"
+                        android:layout_marginRight="5dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="&#128186;"
+                            android:textSize="22sp"
+                            android:gravity="center" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="SEATS LEFT"
+                            android:textSize="9sp"
+                            android:textStyle="bold"
+                            android:textColor="#1A1A1A"
+                            android:letterSpacing="0.06"
+                            android:gravity="center"
+                            android:singleLine="true"
+                            android:layout_marginTop="5dp" />
+
+                        <TextView
+                            android:id="@+id/seatText"
+                            android:layout_width="match_parent"
+                            android:layout_height="38dp"
+                            android:text="12"
+                            android:textStyle="bold"
+                            android:textColor="#1A1A1A"
+                            android:gravity="center"
+                            android:lines="1"
+                            android:maxLines="1"
+                            android:autoSizeTextType="uniform"
+                            android:autoSizeMinTextSize="10sp"
+                            android:autoSizeMaxTextSize="26sp"
+                            android:autoSizeStepGranularity="1sp"
+                            android:layout_marginTop="3dp" />
+
+                    </LinearLayout>
+
+                    <!-- ── STATUS (pastel yellow) ── -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:minHeight="100dp"
+                        android:orientation="vertical"
+                        android:background="#FEFAC4"
+                        android:paddingTop="12dp"
+                        android:paddingBottom="12dp"
+                        android:paddingLeft="4dp"
+                        android:paddingRight="4dp"
+                        android:gravity="center">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="&#128678;"
+                            android:textSize="22sp"
+                            android:gravity="center" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="STATUS"
+                            android:textSize="9sp"
+                            android:textStyle="bold"
+                            android:textColor="#1A1A1A"
+                            android:letterSpacing="0.06"
+                            android:gravity="center"
+                            android:singleLine="true"
+                            android:layout_marginTop="5dp" />
+
+                        <TextView
+                            android:id="@+id/statusText"
+                            android:layout_width="match_parent"
+                            android:layout_height="38dp"
+                            android:text="Arriving"
+                            android:textStyle="bold"
+                            android:textColor="#1A1A1A"
+                            android:gravity="center"
+                            android:lines="1"
+                            android:maxLines="1"
+                            android:autoSizeTextType="uniform"
+                            android:autoSizeMinTextSize="10sp"
+                            android:autoSizeMaxTextSize="18sp"
+                            android:autoSizeStepGranularity="1sp"
+                            android:layout_marginTop="3dp" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <!-- Rule -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="#F5C0D0"
+                    android:layout_marginBottom="12dp" />
+
+                <!-- Students reporting -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginBottom="4dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="&#128101; "
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:id="@+id/reportCountText"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="0 students reporting"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:textColor="#1A1A1A" />
+
+                </LinearLayout>
+
+                <!-- Refresh -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginBottom="14dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="&#128260; "
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:id="@+id/expiryText"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Refreshes every 15 min"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        android:textColor="#777777" />
+
+                </LinearLayout>
+
+                <!-- AI strip — pastel green -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:background="#D8F5E3"
+                    android:paddingTop="12dp"
+                    android:paddingBottom="12dp"
+                    android:paddingLeft="14dp"
+                    android:paddingRight="14dp"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="&#129302; "
+                        android:textSize="16sp" />
+
+                    <TextView
+                        android:id="@+id/aiText"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:text="AI Prediction: Bus may fill in 10 mins"
+                        android:textStyle="bold"
+                        android:textColor="#1A1A1A"
+                        android:textSize="13sp" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- ═══════════════════════════════ -->
+            <!--           BUTTONS             -->
+            <!-- ═══════════════════════════════ -->
+
+            <!-- I'm On The Bus — baby pink -->
+            <Button
+                android:id="@+id/reportButton"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="&#128652;  I'm On The Bus"
+                android:textAllCaps="false"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:backgroundTint="#FFB6C1"
+                android:textColor="#1A1A1A"
+                android:layout_marginBottom="10dp" />
+
+            <!-- Auto + Reset — pastel yellow -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="10dp">
+
+                <Button
+                    android:id="@+id/autoButton"
+                    android:layout_width="0dp"
+                    android:layout_height="50dp"
+                    android:layout_weight="1"
+                    android:text="&#128668;  Shared Auto"
+                    android:textAllCaps="false"
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    android:backgroundTint="#FEFAC4"
+                    android:textColor="#1A1A1A"
+                    android:layout_marginRight="6dp" />
+
+                <Button
+                    android:id="@+id/resetButton"
+                    android:layout_width="0dp"
+                    android:layout_height="50dp"
+                    android:layout_weight="1"
+                    android:text="&#128260;  Reset Meter"
+                    android:textAllCaps="false"
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    android:backgroundTint="#FEFAC4"
+                    android:textColor="#1A1A1A"
+                    android:layout_marginLeft="6dp" />
+
+            </LinearLayout>
+
+            <!-- Contact Driver — pastel green -->
+            <Button
+                android:id="@+id/driverButton"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:text="&#128222;  Contact Driver"
+                android:textAllCaps="false"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:backgroundTint="#D8F5E3"
+                android:textColor="#1A1A1A"
+                android:layout_marginBottom="10dp" />
+
+            <!-- Emergency — bold deep pink -->
+            <Button
+                android:id="@+id/emergencyButton"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="&#128680;  Emergency Alert"
+                android:textAllCaps="false"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:backgroundTint="#FF6B8A"
+                android:textColor="#FFFFFF"
+                android:layout_marginBottom="24dp" />
+
+            <!-- Footer -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="&#128652; Vidyarthi Bus  ·  student powered"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:textColor="#BBBBBB"
+                android:layout_gravity="center" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
